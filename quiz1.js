@@ -7,7 +7,14 @@ function start(){
     document.getElementById("question5").style.display = "none";
 }
 
-
+function startQuiz1() {
+    
+    window.location.reload();
+    document.querySelector('.Quiz Start Again').addEventListener('click', function(){
+      window.location.reload();
+      return false ;
+    });
+  }
 
 
 function startQuiz() {
