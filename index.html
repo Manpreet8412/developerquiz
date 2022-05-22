@@ -8,8 +8,30 @@
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
     <!--Custom css-->
     <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+      #blink {
+        font-size: 30px;
+        font-weight: bold;
+        font-family: sans-serif;
+        color: #1c87c9;
+        transition: 0.1s;
+      }
+    </style>
+
   </head>
   <body>
+    
+    <h1  id="blink" style="border:3px ; border-color:black; background-color: lightseagreen"> Welcome Quiz Game </h1> 
+    
+    <script type="text/javascript">
+      var blink = document.getElementById('blink');
+      setInterval(function() {
+        blink.style.opacity = (blink.style.opacity == 0 ? 1 : 0);
+      }, 1000);
+    </script>
+    
+    
+    
     <h1 style="border:2px ; border-color:black; background-color: lightseagreen"> Welcome Quiz Game </h1>
     <div class="container">
       <div id="quizarea">
@@ -166,6 +188,7 @@
               <h2 class="text-center" style="background-color:lightseagreen">Your Result:</h2>
               <br /><br />
               <p class="text-center" id="result"></p>
+              <input type="button" value="Start Quiz Again "class="btn btn-success text-center" onclick="startQuiz1()"/>
             </div>
 
 
